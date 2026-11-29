@@ -1,0 +1,14 @@
+.venv/
+venv/
+.idea/
+.git/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/
+train_model.py
+main.py
+README.md
